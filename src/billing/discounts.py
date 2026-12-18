@@ -2,7 +2,7 @@
 
 
 def apply_coupon(amount: float, percent: float):
-    return amount * (1 - min(1.0, percent / 100))
+    return amount * (1 - min(1.0, percent))
 
 
 def tier_discount(amount: float, tier: int):
